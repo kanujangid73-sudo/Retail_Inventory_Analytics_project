@@ -396,4 +396,5 @@ metadata, then move to PostgreSQL and a deployed application only after
 defining access control and operational monitoring.
 #   R e t a i l _ i n v e n t o r y _ a n a l y t i c s _ p r o j e c t  
  #   R e t a i l _ I n v e n t o r y _ A n a l y t i c s _ p r o j e c t  
+ #   R e t a i l _ I n v e n t o r y _ A n a l y t i c s _ p r o j e c t  
  
