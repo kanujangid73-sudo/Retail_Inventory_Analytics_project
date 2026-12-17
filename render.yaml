@@ -1,6 +1,7 @@
 services:
   - type: web
     name: stockwise
+    plan: free
     runtime: python
     buildCommand: python seed_data.py
     startCommand: python server.py --host 0.0.0.0 --port $PORT
