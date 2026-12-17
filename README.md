@@ -2,6 +2,15 @@
 
 **Retail inventory analytics and omnichannel operations dashboard**
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Stockwise-2ea44f?style=for-the-badge)](https://stockwise-up0l.onrender.com)
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)](https://sqlite.org/)
+
+> [!TIP]
+> **Explore the deployed application:** [https://stockwise-up0l.onrender.com](https://stockwise-up0l.onrender.com)
+>
+> The demo may take a few moments to wake from Render's free-tier sleep mode.
+
 Stockwise is a validated retail-sales pipeline and buyer-facing portfolio application for:
 
 - identifying product/store combinations that may run short;
@@ -178,6 +187,8 @@ The test suite covers inventory calculations, API-facing service behavior, CSV v
 ## Deploy to Render
 
 The repository includes [`render.yaml`](render.yaml) for a Render Blueprint deployment.
+
+**Live deployment:** [https://stockwise-up0l.onrender.com](https://stockwise-up0l.onrender.com)
 
 1. Push the project to a public or private GitHub repository.
 2. In Render, select **New → Blueprint**.
